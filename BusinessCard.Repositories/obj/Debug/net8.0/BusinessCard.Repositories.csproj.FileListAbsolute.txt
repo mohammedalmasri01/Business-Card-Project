@@ -1,0 +1,17 @@
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Repositories\obj\Debug\net8.0\BusinessCard.Repositories.csproj.AssemblyReference.cache
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Repositories\obj\Debug\net8.0\BusinessCard.Repositories.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Repositories\obj\Debug\net8.0\BusinessCard.Repositories.AssemblyInfoInputs.cache
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Repositories\obj\Debug\net8.0\BusinessCard.Repositories.AssemblyInfo.cs
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Repositories\obj\Debug\net8.0\BusinessCard.Repositories.csproj.CoreCompileInputs.cache
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Repositories\bin\Debug\net8.0\BusinessCard.Repositories.deps.json
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Repositories\bin\Debug\net8.0\BusinessCard.Repositories.runtimeconfig.json
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Repositories\bin\Debug\net8.0\BusinessCard.Repositories.dll
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Repositories\bin\Debug\net8.0\BusinessCard.Repositories.pdb
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Repositories\bin\Debug\net8.0\BusinessCard.Domain.dll
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Repositories\bin\Debug\net8.0\BusinessCard.Domain.pdb
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Repositories\obj\Debug\net8.0\Business.3B12EFCF.Up2Date
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Repositories\obj\Debug\net8.0\BusinessCard.Repositories.dll
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Repositories\obj\Debug\net8.0\refint\BusinessCard.Repositories.dll
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Repositories\obj\Debug\net8.0\BusinessCard.Repositories.pdb
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Repositories\obj\Debug\net8.0\BusinessCard.Repositories.genruntimeconfig.cache
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Repositories\obj\Debug\net8.0\ref\BusinessCard.Repositories.dll

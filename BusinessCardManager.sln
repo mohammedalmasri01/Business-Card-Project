@@ -1,0 +1,74 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BusinessCard.API", "BusinessCard.API\BusinessCard.API.csproj", "{81D01867-BF8C-420F-A26D-9FFD2CCA8DB0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BusinessCard.Domain", "BusinessCard.Domain\BusinessCard.Domain.csproj", "{B2D76EC5-A47C-48AE-8BD1-5E55700E942E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BusinessCard.Repositories", "BusinessCard.Repositories\BusinessCard.Repositories.csproj", "{5D799049-C744-413F-A31F-D1183DA498CF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BusinessCard.Services", "BusinessCard.Services\BusinessCard.Services.csproj", "{6DE8BDAA-EFDC-40ED-91A6-CE38B6706146}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BusinessCard.Migrations", "BusinessCard.Migrations\BusinessCard.Migrations.csproj", "{B2D5E949-BD09-4DC8-817A-2D0ACF0E028A}"
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "business-cards-Web", "business-cards-Web\", "{B6CBC711-D7AF-838B-AEC4-A6ADD7845C3A}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.0"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_42032"
+		Debug.AspNetCompiler.PhysicalPath = "business-cards-Web\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_42032\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_42032"
+		Release.AspNetCompiler.PhysicalPath = "business-cards-Web\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_42032\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "42032"
+		SlnRelativePath = "business-cards-Web\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{81D01867-BF8C-420F-A26D-9FFD2CCA8DB0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81D01867-BF8C-420F-A26D-9FFD2CCA8DB0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81D01867-BF8C-420F-A26D-9FFD2CCA8DB0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81D01867-BF8C-420F-A26D-9FFD2CCA8DB0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2D76EC5-A47C-48AE-8BD1-5E55700E942E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2D76EC5-A47C-48AE-8BD1-5E55700E942E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2D76EC5-A47C-48AE-8BD1-5E55700E942E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2D76EC5-A47C-48AE-8BD1-5E55700E942E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5D799049-C744-413F-A31F-D1183DA498CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D799049-C744-413F-A31F-D1183DA498CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D799049-C744-413F-A31F-D1183DA498CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D799049-C744-413F-A31F-D1183DA498CF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6DE8BDAA-EFDC-40ED-91A6-CE38B6706146}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6DE8BDAA-EFDC-40ED-91A6-CE38B6706146}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6DE8BDAA-EFDC-40ED-91A6-CE38B6706146}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6DE8BDAA-EFDC-40ED-91A6-CE38B6706146}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2D5E949-BD09-4DC8-817A-2D0ACF0E028A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2D5E949-BD09-4DC8-817A-2D0ACF0E028A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2D5E949-BD09-4DC8-817A-2D0ACF0E028A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2D5E949-BD09-4DC8-817A-2D0ACF0E028A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B6CBC711-D7AF-838B-AEC4-A6ADD7845C3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6CBC711-D7AF-838B-AEC4-A6ADD7845C3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6CBC711-D7AF-838B-AEC4-A6ADD7845C3A}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6CBC711-D7AF-838B-AEC4-A6ADD7845C3A}.Release|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {536A8C80-DAD3-4F61-B4A0-A2D970818007}
+	EndGlobalSection
+EndGlobal

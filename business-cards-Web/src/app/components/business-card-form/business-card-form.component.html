@@ -1,0 +1,62 @@
+<div class="card-form">
+  <h2>Create Business Card</h2>
+
+  <form [formGroup]="form" (ngSubmit)="submit()">
+    <div>
+      <label>Full Name *</label>
+      <input formControlName="fullName" />
+      <div *ngIf="form.get('fullName')?.touched && form.get('fullName')?.invalid" class="error">
+        Name is required.
+      </div>
+    </div>
+
+    <div>
+      <label>Email</label>
+      <input formControlName="email" />
+    </div>
+
+    <div>
+      <label>Phone</label>
+      <input formControlName="phone" />
+    </div>
+
+    <div>
+      <label>Address</label>
+      <input formControlName="address" />
+    </div>
+
+    <div>
+      <label>Gender</label>
+      <select formControlName="gender">
+        <option value="">--</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+      </select>
+    </div>
+
+    <div>
+      <label>Age</label>
+      <input type="number" formControlName="age" min="0" />
+    </div>
+
+    <div class="file-upload">
+      <label>Photo (PNG/JPG, max 1 MB)</label>
+      <input type="file" accept="image/png,image/jpeg" (change)="onFileSelected($event)" />
+      <button type="button" *ngIf="previewDataUrl" (click)="removeImage()">Remove Image</button>
+      <div *ngIf="errorMessage" class="error">{{errorMessage}}</div>
+    </div>
+
+    <div class="preview" *ngIf="previewDataUrl">
+      <h4>Preview</h4>
+      <img [src]="previewDataUrl" alt="preview" style="max-width: 200px; max-height:200px;" />
+    </div>
+
+    <div class="actions">
+      <button type="submit" [disabled]="isSubmitting">Save</button>
+    </div>
+
+    <div *ngIf="successMessage" class="success">{{successMessage}}</div>
+    <div *ngIf="errorMessage" class="error">{{errorMessage}}</div>
+  </form>
+</div>

@@ -1,0 +1,14 @@
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Domain\bin\Debug\net8.0\BusinessCard.Domain.deps.json
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Domain\bin\Debug\net8.0\BusinessCard.Domain.runtimeconfig.json
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Domain\bin\Debug\net8.0\BusinessCard.Domain.dll
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Domain\bin\Debug\net8.0\BusinessCard.Domain.pdb
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Domain\obj\Debug\net8.0\BusinessCard.Domain.csproj.AssemblyReference.cache
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Domain\obj\Debug\net8.0\BusinessCard.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Domain\obj\Debug\net8.0\BusinessCard.Domain.AssemblyInfoInputs.cache
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Domain\obj\Debug\net8.0\BusinessCard.Domain.AssemblyInfo.cs
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Domain\obj\Debug\net8.0\BusinessCard.Domain.csproj.CoreCompileInputs.cache
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Domain\obj\Debug\net8.0\BusinessCard.Domain.dll
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Domain\obj\Debug\net8.0\refint\BusinessCard.Domain.dll
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Domain\obj\Debug\net8.0\BusinessCard.Domain.pdb
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Domain\obj\Debug\net8.0\BusinessCard.Domain.genruntimeconfig.cache
+C:\Users\m.almasri\Desktop\ProgressSoft Task\BusinessCardManager\BusinessCard.Domain\obj\Debug\net8.0\ref\BusinessCard.Domain.dll

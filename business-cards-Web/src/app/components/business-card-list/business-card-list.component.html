@@ -1,0 +1,15 @@
+<div class="list">
+  <h3>Business Cards</h3>
+  <div *ngFor="let c of cards" class="card">
+    <div class="left">
+      <div *ngIf="toDataUrl(c.profilePictureUrl) as src">
+        <img [src]="src" alt="photo" style="max-width:100px; max-height:100px;" />
+      </div>
+    </div>
+    <div class="right">
+      <div><strong>{{c.fullName}}</strong></div>
+      <div>{{c.email}}</div>
+      <div>{{c.phone}}</div>
+    </div>
+  </div>
+</div>

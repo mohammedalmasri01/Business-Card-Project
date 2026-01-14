@@ -1,0 +1,6 @@
+@BusinessCard.API_HostAddress = http://localhost:5035
+
+GET {{BusinessCard.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
